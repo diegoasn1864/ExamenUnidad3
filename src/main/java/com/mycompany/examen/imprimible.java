@@ -4,13 +4,6 @@
  */
 package com.mycompany.examen;
 
-/**
- *
- * @author Diego
- */
-public class imprimible {
-
 public interface Imprimible {
     void imprimir();
-}
 }
